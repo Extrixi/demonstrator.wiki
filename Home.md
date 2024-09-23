@@ -14,7 +14,7 @@ There was some interesting thing that was made, some cool new tricks that I coul
 
 Programmer / GitHub Engineer / Build Engineer signing off. ✌️ 
 
-~ domibron 2024
+~ domibron
 ```
 
 # [The Quest System](https://github.com/Extrixi/demonstrator/wiki/Quest-System)
