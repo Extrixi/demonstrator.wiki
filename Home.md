@@ -20,7 +20,7 @@ Not all code is documented, this is either because you should not need to edit o
 
 ---
 
-# [The Debug Console Systems](https://github.com/Extrixi/demonstrator/wiki/Debug-Console)
+# [The Debug Console Systems](https://github.com/Extrixi/demonstrator/wiki/Debug-Console-Systems)
 
 # [The Grind Rail Systems](https://github.com/Extrixi/demonstrator/wiki/Grind-Rail-Systems)
 
