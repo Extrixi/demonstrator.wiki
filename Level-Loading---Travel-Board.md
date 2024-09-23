@@ -257,6 +257,7 @@ This is the level icon on the travel board, it just allows the player to click o
 # Hub
 This is the hub icon on the travel board, it just allows the player to click on this and load the hub.
 
+---
 
 ```
       _                 _ _                     
@@ -266,3 +267,4 @@ This is the hub icon on the travel board, it just allows the player to click on 
  | (_| | (_) | | | | | | | |_) | | | (_) | | | |
   \__,_|\___/|_| |_| |_|_|_.__/|_|  \___/|_| |_|
 ```
+
