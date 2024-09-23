@@ -18,4 +18,5 @@ Tries to load the last hub the player visited, if there is no save file, then a 
 
 ### Quit
 Application.Quit();
+
 That's it. :3
