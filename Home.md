@@ -1,5 +1,6 @@
 # Welcome to the demonstrator wiki!
 
+
 > [!TIP]
 > Information on the game files is here.
 
