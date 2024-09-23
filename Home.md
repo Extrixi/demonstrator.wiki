@@ -20,7 +20,7 @@ Not all code is documented, this is either because you should not need to edit o
 
 ---
 
-# [The Grind Rail Systems](https://github.com/Extrixi/demonstrator/wiki/Grind-Rail-Systems#grindrail)
+# [The Grind Rail Systems](https://github.com/Extrixi/demonstrator/wiki/Grind-Rail-Systems)
 
 # [The Interaction Systems](https://github.com/Extrixi/demonstrator/wiki/Interaction-Systems)
 
