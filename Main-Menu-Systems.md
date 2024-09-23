@@ -20,3 +20,15 @@ Tries to load the last hub the player visited, if there is no save file, then a 
 Application.Quit();
 
 That's it. :3
+
+---
+
+```
+      _                 _ _                     
+     | |               (_) |                    
+   __| | ___  _ __ ___  _| |__  _ __ ___  _ __  
+  / _` |/ _ \| '_ ` _ \| | '_ \| '__/ _ \| '_ \ 
+ | (_| | (_) | | | | | | | |_) | | | (_) | | | |
+  \__,_|\___/|_| |_| |_|_|_.__/|_|  \___/|_| |_|
+```
+
