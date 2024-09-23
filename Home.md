@@ -24,7 +24,7 @@ Not all code is documented, this is either because you should not need to edit o
 
 # [The Interaction Systems](https://github.com/Extrixi/demonstrator/wiki/Interaction-Systems)
 
-# [The Level Loading / Travel Board Systems](https://github.com/Extrixi/demonstrator/wiki/Level-Loading---Travel-Board)
+# [The Level Loading / Travel Board Systems](https://github.com/Extrixi/demonstrator/wiki/Level-Loading-and-Travel-Board-Systems)
 
 # [The Main Menu Systems](https://github.com/Extrixi/demonstrator/wiki/Main-Menu-Systems)
 
