@@ -22,12 +22,14 @@ Not all code is documented, this is either because you should not need to edit o
 
 # [The Grind Rail Systems](https://github.com/Extrixi/demonstrator/wiki/Grind-Rail-Systems#grindrail)
 
-# [The Level Loading / Travel Board Systems](https://github.com/Extrixi/demonstrator/wiki/Level-Loading---Travel-Board#levelloading)
+# [The Interaction Systems](https://github.com/Extrixi/demonstrator/wiki/Interaction-Systems)
 
-# [The Main Menu Systems](https://github.com/Extrixi/demonstrator/wiki/Main-Menu-Systems#mainmenu)
+# [The Level Loading / Travel Board Systems](https://github.com/Extrixi/demonstrator/wiki/Level-Loading---Travel-Board)
 
-# [The Player Systems](https://github.com/Extrixi/demonstrator/wiki/Player-Systems#playermanager)
+# [The Main Menu Systems](https://github.com/Extrixi/demonstrator/wiki/Main-Menu-Systems)
+
+# [The Player Systems](https://github.com/Extrixi/demonstrator/wiki/Player-Systems)
 
 # [The Quest System](https://github.com/Extrixi/demonstrator/wiki/Quest-System)
 
-# [The Save Systems](https://github.com/Extrixi/demonstrator/wiki/Save-System#savemanager)
+# [The Save Systems](https://github.com/Extrixi/demonstrator/wiki/Save-System)
