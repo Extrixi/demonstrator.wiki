@@ -243,3 +243,5 @@ This manages the player's quest UI, if the player presses `N` then the UI will o
  | (_| | (_) | | | | | | | |_) | | | (_) | | | |
   \__,_|\___/|_| |_| |_|_|_.__/|_|  \___/|_| |_|
 ```
+
+[[Back to top]](https://github.com/Extrixi/demonstrator/wiki/Quest-System#questmanager)
