@@ -13,4 +13,6 @@ Information on the game files is here.
 > ~ domibron
 
 
+# [The Level Loading / Travel Board System](https://github.com/Extrixi/demonstrator/wiki/Level-Loading---Travel-Board#levelloading)
+
 # [The Quest System](https://github.com/Extrixi/demonstrator/wiki/Quest-System)
