@@ -22,7 +22,7 @@ This is the current state of the quest. It can be in 4 states.
 |Accepted|2|
 |Completed|3|
 
-
+---
 
 ### QuestInfo (struct) _[Serializable]_
 This is the quest itself. This has all the information of the quest.
@@ -42,14 +42,14 @@ This is the quest itself. This has all the information of the quest.
 #### Clone
 Returns a new QuestInfo with the same details, this is used to copy the quest data to another quest.
 
-
+---
 
 ### QuestData (Dictionary<int, QuestInfo>)
 This is a dictionary that contains all of the quests. This is done so they can be called.
 > [!NOTE]
 > This was meant to be used differently, I just did not have the time 😞.
 
-
+---
 
 ### PinnedQuests (int[3])
 This is an int array of a max of 3 items. This is used to store pinned quests.
