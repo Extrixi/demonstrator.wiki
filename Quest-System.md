@@ -37,7 +37,9 @@ This is the quest itself. This has all the information of the quest.
 |State|QuestState|The state of a quest, used for checks.|
 
 #### ToString
-    $"[ {{ID = {UID} }}, {{ Name = {Name} }}, {{ Hub = {Hub} }}, {{ Messages = {Tasks.ToString()}}}, {{ Progress = {State.ToString()} }}, {{ CurrentState = {CurrentProgress} }} ]"`
+```
+$"[ {{ID = {UID} }}, {{ Name = {Name} }}, {{ Hub = {Hub} }}, {{ Messages = {Tasks.ToString()}}}, {{ Progress = {State.ToString()} }}, {{ CurrentState = {CurrentProgress} }} ]"
+```
 
 #### Clone
 Returns a new QuestInfo with the same details, this is used to copy the quest data to another quest.
