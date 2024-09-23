@@ -12,7 +12,7 @@ The quest manager gives you the ability to interact with the quests and to save 
 
 
 
-### **QuestState** (enum) _[Serializable]_
+### QuestState (enum) _[Serializable]_
 This is the current state of the quest. It can be in 4 states.
 
 |State|int|
