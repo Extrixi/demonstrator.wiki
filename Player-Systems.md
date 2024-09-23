@@ -42,3 +42,100 @@ Allows you to enable parts of the player as well as disable them.
 
 
 # LookController
+Gives the player the ability to look around.
+
+
+
+## Variables / Data Types
+
+
+
+### IsEnabled (bool)
+If this is false, then the camera will be disabled, and if true, the camera will be enabled.
+
+---
+
+### IsLocked (bool)
+If this is false, then the player cannot look around, and if true, then they can look around.
+
+---
+
+### Sensitivity (float)
+The sensitivity of the mouse.
+
+> [!IMPORTANT]
+> Have the sense be loaded from save data.
+
+
+
+# SkatingAudioManager
+Plays the skating SFX. Only plays if the player is moving and is grounded.
+The audio pitch will change according to speed.
+
+
+
+# GrindSystem
+Manages the grinding of the player using splines.
+
+> [!IMPORTANT]
+> There is a bug where the player cannot jump onto the rail's end, otherwise, they will be immediately dismounted.
+
+
+
+## Variables / Data Types
+
+
+
+### Threshold (float)
+How close does the player need to be at the end before they are dismounted.
+
+---
+
+### IsGrinding (bool)
+Used to only run code when the player is currently grinding. This is used in other scripts as a check.
+
+---
+
+### MinGrindSpeed (float)
+The minimum speed on the rail, if the player is too slow, they will be sped up to this speed.
+
+---
+
+### YOffset (float)
+Adjusts the height where the player is on the spline. 1 is perfect for 2 a high player.
+
+---
+
+### RerailDelayTime (float)
+How long to wait before enabling the player to use rails again.
+
+
+
+## Functions
+
+
+
+### StartGrind (SplineContainer splineComp)
+Snaps the player to the grind rail, disables the movement controller and only allows the player to grind.
+
+---
+
+### StopGrinding()
+Stops the grinding, and returns all control to everything that was disabled.
+
+---
+
+### StopGrindingIEnumerator: IEnumerator
+This is for delaying the re-mount of the rail.
+
+---
+
+```
+      _                 _ _                     
+     | |               (_) |                    
+   __| | ___  _ __ ___  _| |__  _ __ ___  _ __  
+  / _` |/ _ \| '_ ` _ \| | '_ \| '__/ _ \| '_ \ 
+ | (_| | (_) | | | | | | | |_) | | | (_) | | | |
+  \__,_|\___/|_| |_| |_|_|_.__/|_|  \___/|_| |_|
+```
+
