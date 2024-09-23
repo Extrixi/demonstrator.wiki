@@ -14,7 +14,7 @@
 > ~ domibron
 
 P.S.
-Not all code is documented, this is either because you should not need to edit or even use those systems, I could not locate it in files or it was WIP. Though, thank you for reading this.
+Not all code is documented, this is either because you should not need to edit or even use those systems, I could not locate it in files, it was WIP or it was from online. Though, thank you for reading this.
 
 
 # [The Level Loading / Travel Board System](https://github.com/Extrixi/demonstrator/wiki/Level-Loading---Travel-Board#levelloading)
