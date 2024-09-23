@@ -21,3 +21,14 @@ enables the debugging tool I made to test code, mainly splines without needing t
 
 ### (DEBUG) BluePos (Vector3)
 The position of the fake player.
+
+```
+      _                 _ _                     
+     | |               (_) |                    
+   __| | ___  _ __ ___  _| |__  _ __ ___  _ __  
+  / _` |/ _ \| '_ ` _ \| | '_ \| '__/ _ \| '_ \ 
+ | (_| | (_) | | | | | | | |_) | | | (_) | | | |
+  \__,_|\___/|_| |_| |_|_|_.__/|_|  \___/|_| |_|
+```
+
+[[Back to top]](https://github.com/Extrixi/demonstrator/wiki/Grind-Rail-Systems#grindrail)
