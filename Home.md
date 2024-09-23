@@ -1,6 +1,7 @@
-Welcome to the demonstrator wiki!
+# Welcome to the demonstrator wiki!
 
-Information on the game files is here.
+> [!TIP]
+> Information on the game files is here.
 
 > [!CAUTION]
 > Do not put files in assets. Put them in a folder or make a folder for them.
