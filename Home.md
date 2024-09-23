@@ -16,6 +16,8 @@
 
 # [The Level Loading / Travel Board System](https://github.com/Extrixi/demonstrator/wiki/Level-Loading---Travel-Board#levelloading)
 
+# [The Player Systems](https://github.com/Extrixi/demonstrator/wiki/Player-Systems#playermanager)
+
 # [The Quest System](https://github.com/Extrixi/demonstrator/wiki/Quest-System)
 
 # [The Save System ](https://github.com/Extrixi/demonstrator/wiki/Save-System#savemanager)
