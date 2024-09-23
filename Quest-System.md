@@ -196,6 +196,17 @@ This is where all the core quests are stored. This is for all quests in the game
 
 > Was planning to redo this a little.
 
+This is the Dictionary of int QuestUID for keys and QuestInfo for the data.
+
+public static Dictionary<int, QuestInfo> QuestDefualt = new Dictionary<int, QuestInfo>()
+
+## Example of how to add another quest.
+Just add another one of these.
+
+    {2, new QuestInfo(2, "Q_2H_1", 0, new string[] { "Task 1", "Task 2" })},
+
+Remember to change the key to the next number. So if there are 9 quests, the next one will be 10.
+
 
 # QuestItem
 This is for use of the Quest UI for the player. This is to display the quest item in the player's quest UI of accepted quests. They can pin the quest and unpin them.
