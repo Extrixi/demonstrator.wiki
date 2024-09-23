@@ -22,6 +22,8 @@ enables the debugging tool I made to test code, mainly splines without needing t
 ### (DEBUG) BluePos (Vector3)
 The position of the fake player.
 
+---
+
 ```
       _                 _ _                     
      | |               (_) |                    
