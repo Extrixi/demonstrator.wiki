@@ -7,7 +7,7 @@ This manages the save file of the game (currently only supports one save file).
 
 
 
-### savegame (string)
+### saveName (string)
 This is used to access the saved file with that name. You can use this to make a system to use different save files.
 
 
