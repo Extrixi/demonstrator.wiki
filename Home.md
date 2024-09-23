@@ -1,6 +1,6 @@
 # Welcome to the demonstrator wiki!
 
-demonstrator is the dev name. not the actual game name.
+demonstrator is the dev name, not the actual game name.
 
 > [!TIP]
 > Information on the game files is here.
