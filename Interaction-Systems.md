@@ -133,3 +133,4 @@ Sets the outline to 0 so it is hidden.
   \__,_|\___/|_| |_| |_|_|_.__/|_|  \___/|_| |_|
 ```
 
+[[Back to top]](https://github.com/Extrixi/demonstrator/wiki/Interaction-Systems#interactionmanager)
