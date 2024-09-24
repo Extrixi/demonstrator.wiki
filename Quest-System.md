@@ -90,7 +90,7 @@ This will trigger the onQuestsUpdated event.
 
 
 > [!WARNING]
-> Depreciated - Do not use this method, please use other methods provided.
+> Deprecated - Do not use this method, please use other methods provided.
 
 > ### (int uid, QuestInfo questInfo)
 > You pass in the UID of the quest you want to update and the quest info you want to update. 
