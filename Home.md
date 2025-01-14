@@ -16,7 +16,7 @@ demonstrator is the dev name, not the actual game name.
 > ~ domibron
 
 P.S.
-Not all code is documented, this is either because you should not need to edit or even use those systems, I could not locate it in files, it was WIP or it was from stack overflow. Though, thank you for reading this.
+Not all code is documented, this is either because I could not locate it in files, it was WIP or i had no time. Though, thank you for reading this.
 
 ---
 
